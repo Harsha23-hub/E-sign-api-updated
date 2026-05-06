@@ -1,0 +1,6 @@
+Admin Login Credentials
+
+Email: admin@esign.com
+Password: AdminPassword@123
+
+Login URL: http://localhost:5173/login (or your deployed URL)
